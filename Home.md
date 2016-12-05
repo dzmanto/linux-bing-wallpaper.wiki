@@ -23,7 +23,7 @@ sudo apt-get install gettext
 ```
 
 ## Installation
-I made a script [crontab_install.sh](https://github.com/dzmanto/linux-bing-wallpaper/blob/master/crontab_install.sh) available to facilitate automation of linux-bing-wallpaper. The script adds an entry to your crontab. With that entry, linux-bing-wallpaper will be launched at machine startup. To make that crontab entry, download and save [crontab_install.sh](https://github.com/dzmanto/linux-bing-wallpaper/blob/master/crontab_install.sh).
+I made a script [crontab_install.sh](https://github.com/dzmanto/linux-bing-wallpaper/blob/master/crontab_install.sh) available to facilitate automation of linux-bing-wallpaper. The script adds an entry to your crontab. With that entry, linux-bing-wallpaper will be launched at machine startup. To make that crontab entry, download and save [crontab_install.sh](https://github.com/dzmanto/linux-bing-wallpaper/blob/master/crontab_install.sh). You may then invoke [crontab_install.sh](https://github.com/dzmanto/linux-bing-wallpaper/blob/master/crontab_install.sh) via
 ```
 chmod +x crontab_install.sh
 ./crontab_install.sh
