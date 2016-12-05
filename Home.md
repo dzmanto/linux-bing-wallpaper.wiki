@@ -1,6 +1,12 @@
 # Welcome to the linux-bing-wallpaper wiki!
 
-## Pre-requisites
+## Dependencies
+### Essential
+linux-bing-wallpaper requires curl. Curl is a command line utility that downloads files such as .jpg wallpaper files from bing. You may install curl in Debian-based distros such as Ubuntu via
+```
+sudo apt-get update
+sudo apt-get install curl
+```
 ### Image annotation
 linux-bing-wallpaper depends on [imagemagick](http://www.imagemagick.org/script/index.php) in order to annotate images. You may install imagemagick in Debian-based distros such as Ubuntu via
 ```
