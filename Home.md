@@ -8,7 +8,7 @@ sudo apt-get update
 sudo apt-get install imagemagick --fix-missing
 ```
 ### KDE
-linux-bing-wallpaper depends on xdotool and on gettext to set wallpapers in KDE.
+linux-bing-wallpaper depends on xdotool and on gettext to set wallpapers in [KDE](https://www.kde.org/).
 Get xdotool and gettext in Debian-based distros such as Ubuntu via
 ```
 sudo apt-get update
