@@ -29,7 +29,7 @@ chmod +x crontab_install.sh
 ./crontab_install.sh
 rm crontab_install.sh
 ```
-You may check the result and invoke
+You may check the result and run
 ```
 crontab -l
 ```
