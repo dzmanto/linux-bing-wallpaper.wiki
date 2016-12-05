@@ -22,7 +22,7 @@ sudo apt-get install xdotool
 sudo apt-get install gettext
 ```
 
-## Installation
+## Automated startup
 I made a script [crontab_install.sh](https://github.com/dzmanto/linux-bing-wallpaper/blob/master/crontab_install.sh) available to facilitate automation of linux-bing-wallpaper. The script adds an entry to your crontab. With that entry, linux-bing-wallpaper will be launched at machine startup. To make that crontab entry, download and save [crontab_install.sh](https://github.com/dzmanto/linux-bing-wallpaper/blob/master/crontab_install.sh). You may then invoke [crontab_install.sh](https://github.com/dzmanto/linux-bing-wallpaper/blob/master/crontab_install.sh) via
 ```
 chmod +x crontab_install.sh
@@ -37,3 +37,16 @@ The result should read
 ```
 @reboot /usr/bin/bing_wallpaper.sh
 ```
+
+## Delete automated startup
+Automated startup can be reversed via [crontab_remove.sh](https://github.com/dzmanto/linux-bing-wallpaper/blob/master/crontab_remove.sh). The script deletes an entry from your crontab. Without that entry, linux-bing-wallpaper will no longer be launched at machine startup. To remove that crontab entry, download and save [crontab_remove.sh](https://github.com/dzmanto/linux-bing-wallpaper/blob/master/crontab_remove.sh). You may then invoke [crontab_remove.sh](https://github.com/dzmanto/linux-bing-wallpaper/blob/master/crontab_remove.sh) via
+```
+chmod +x crontab_remove.sh
+./crontab_remove.sh
+rm crontab_remove.sh
+```
+You may check the result and run
+```
+crontab -l
+```
+The result should be an empty line.
