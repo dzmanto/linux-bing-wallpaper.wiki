@@ -21,3 +21,20 @@ sudo apt-get update
 sudo apt-get install xdotool
 sudo apt-get install gettext
 ```
+
+## Installation
+I made a script crontab_install.sh available to facilitate automation of linux-bing-wallpaper. The script adds an entry to your crontab. With that entry, linux-bing-wallpaper will be launched at machine startup. To make that crontab entry
+* download crontab_install.sh
+```
+chmod +x crontab_install.sh
+./crontab_install.sh
+rm crontab_install.sh
+```
+You may check the result and invoke
+```
+crontab -l
+```
+The result should read
+```
+@reboot /usr/bin/bing_wallpaper.sh
+```
