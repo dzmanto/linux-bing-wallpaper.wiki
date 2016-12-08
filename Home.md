@@ -15,7 +15,7 @@ sudo apt-get install imagemagick --fix-missing
 ```
 ### KDE
 linux-bing-wallpaper for [KDE](https://www.kde.org/) depends on xdotool and on gettext.
-Get xdotool and gettext in Debian-based distros such as Ubuntu via
+You may install xdotool and gettext in Debian-based distros such as Ubuntu via
 ```
 sudo apt-get update
 sudo apt-get install xdotool
@@ -24,7 +24,7 @@ sudo apt-get install gettext
 
 ### XFCE
 linux-bing-wallpaper for [xfce](http://xfce.org/) depends on xconf-query.
-Get xconf-query in Debian-based distros such as Ubuntu via
+You may install xconf-query in Debian-based distros such as Ubuntu via
 ```
 sudo apt-get update
 sudo apt-get install xfconf
