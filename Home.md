@@ -23,7 +23,7 @@ sudo apt-get install gettext
 ```
 
 ### XFCE
-linux-bing-wallpaper for xfce depends on xconf-query.
+linux-bing-wallpaper for [xfce](http://xfce.org/) depends on xconf-query.
 Get xconf-query in Debian-based distros such as Ubuntu via
 ```
 sudo apt-get update
