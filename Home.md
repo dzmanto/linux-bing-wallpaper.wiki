@@ -2,20 +2,20 @@
 
 ## Dependencies
 ### Essential
-linux-bing-wallpaper requires [curl](https://curl.haxx.se/docs/httpscripting.html). [Curl](https://curl.haxx.se/docs/httpscripting.html) is a nice command line utility that downloads files such as .jpg wallpaper files from bing. You may install [curl](https://curl.haxx.se/docs/httpscripting.html) in [Debian](https://www.debian.org/)-based distros such as [Ubuntu](https://www.ubuntu.com/) via
+linux-bing-wallpaper requires [curl](https://curl.haxx.se/docs/httpscripting.html). [Curl](https://curl.haxx.se/docs/httpscripting.html) is a nice command line utility that downloads files such as .jpg wallpaper files from bing. In [Debian](https://www.debian.org/)-based distros such as [Ubuntu](https://www.ubuntu.com/) you may install [curl](https://curl.haxx.se/docs/httpscripting.html) via
 ```
 sudo apt-get update
 sudo apt-get install curl
 ```
 ### Image annotation
-linux-bing-wallpaper depends on [imagemagick](http://www.imagemagick.org/script/index.php) in order to annotate images. You may install [imagemagick](http://www.imagemagick.org/script/index.php) in [Debian](https://www.debian.org/)-based distros such as [Ubuntu](https://www.ubuntu.com/) via
+linux-bing-wallpaper depends on [imagemagick](http://www.imagemagick.org/script/index.php) in order to annotate images. In [Debian](https://www.debian.org/)-based distros such as [Ubuntu](https://www.ubuntu.com/) you may install [imagemagick](http://www.imagemagick.org/script/index.php) via
 ```
 sudo apt-get update
 sudo apt-get install imagemagick --fix-missing
 ```
 ### KDE
 linux-bing-wallpaper for [KDE](https://www.kde.org/) depends on xdotool and on gettext.
-You may install xdotool and gettext in [Debian](https://www.debian.org/)-based distros such as [Ubuntu](https://www.ubuntu.com/) via
+In [Debian](https://www.debian.org/)-based distros such as [Ubuntu](https://www.ubuntu.com/) you may install xdotool and gettext via
 ```
 sudo apt-get update
 sudo apt-get install xdotool
@@ -24,7 +24,7 @@ sudo apt-get install gettext
 
 ### XFCE
 linux-bing-wallpaper for [xfce](http://xfce.org/) depends on xconf-query.
-You may install xconf-query in [Debian](https://www.debian.org/)-based distros such as [Ubuntu](https://www.ubuntu.com/) via
+In [Debian](https://www.debian.org/)-based distros such as [Ubuntu](https://www.ubuntu.com/) you may install xconf-query via
 ```
 sudo apt-get update
 sudo apt-get install xfconf
